@@ -1,27 +1,27 @@
 {
     "builds/sunluS8AutoLevel5x5.js": {
-        "version": "d030b9938a94e3c01280f2222ba77fb874b7f5aa",
+        "version": "4670f33daa8bc92f615c36791cedd00e2348cce2",
         "md5": "96f1d621198a8b1d47a89412f7c57251",
-        "assetId": 804460820
+        "assetId": 808325109
     },
     "builds/sunluS8AutoLevel7x7.js": {
-        "version": "d030b9938a94e3c01280f2222ba77fb874b7f5aa",
+        "version": "4670f33daa8bc92f615c36791cedd00e2348cce2",
         "md5": "33ef7ff22713e97173ccc427398d15c3",
-        "assetId": 804460856
+        "assetId": 808325140
     },
     "builds/sunluS8Base.js": {
-        "version": "d030b9938a94e3c01280f2222ba77fb874b7f5aa",
+        "version": "4670f33daa8bc92f615c36791cedd00e2348cce2",
         "md5": "191ff52a3ed29b499d79eaea74fcd34a",
-        "assetId": 804460875
+        "assetId": 808325174
     },
     "builds/sunluS8ManualMesh5x5.js": {
-        "version": "d030b9938a94e3c01280f2222ba77fb874b7f5aa",
+        "version": "4670f33daa8bc92f615c36791cedd00e2348cce2",
         "md5": "0941991dadb3ed818f46b9def93c6e20",
-        "assetId": 804460903
+        "assetId": 808325206
     },
     "builds/sunluS8ManualMesh7x7.js": {
-        "version": "d030b9938a94e3c01280f2222ba77fb874b7f5aa",
+        "version": "4670f33daa8bc92f615c36791cedd00e2348cce2",
         "md5": "b4a90d8ce59b24538f3983e95d4827e6",
-        "assetId": 804460927
+        "assetId": 808325222
     }
 }
