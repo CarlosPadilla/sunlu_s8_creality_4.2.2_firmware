@@ -7,7 +7,7 @@ module.exports = {
     },
     based_on: {
         repo: "https://github.com/MarlinFirmware/Configurations/",
-        path: "/config/examples/Creality/Ender-3/CrealityV422/",
+        path: "/config/examples/Creality/Ender-3 Pro/CrealityV422/",
         stable_branch: "release-{{marlin_version}}",
         nightly_branch: "bugfix-2.1.x"
     },
@@ -39,7 +39,7 @@ module.exports = {
             ["INVERT_X_DIR", true],
             ["INVERT_Y_DIR", true],
             ["INVERT_Z_DIR", false],
-            ["INVERT_E0_DIR", true],
+            ["INVERT_E0_DIR", false],
 
             // Screen: use the Creality 12864 (ST7920) pin mapping from the board's
             // pins file. The Sunlu S8 display is electrically the same panel, so
