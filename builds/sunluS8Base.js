@@ -42,9 +42,9 @@ module.exports = {
             ["INVERT_E0_DIR", false],
             
             // Endstop inversion, needed for endstops to work properly switches in sunlu s8 are normally closed
-            ["X_MIN_ENDSTOP_INVERTING", true],
-            ["Y_MIN_ENDSTOP_INVERTING", true],
-            ["Z_MIN_ENDSTOP_INVERTING", true],
+            ["X_MIN_ENDSTOP_HIT_STATE", q`HIGH`],
+            ["Y_MIN_ENDSTOP_HIT_STATE", q`HIGH`],
+            ["Z_MIN_ENDSTOP_HIT_STATE", q`HIGH`],
             
 
             // Leave your homing directions at -1 (so Marlin knows home is at the minimum/switch side):
@@ -78,9 +78,6 @@ module.exports = {
             "LCD_BED_TRAMMING",
             "BED_TRAMMING_INCLUDE_CENTER",
 
-            // Disable Creality 4.2.2 warnings
-            "NO_CREALITY_422_MCU_WARNING",
-            "NO_CREALITY_422_DRIVER_WARNING"
         ],
         disable: []
     },
@@ -90,7 +87,11 @@ module.exports = {
             "HOST_ACTION_COMMANDS",
 
             // Advanced pause for M600 filament change
-            "ADVANCED_PAUSE_FEATURE"
+            "ADVANCED_PAUSE_FEATURE",
+
+            // Disable Creality 4.2.2 warnings
+            "NO_CREALITY_422_MCU_WARNING",
+            "NO_CREALITY_422_DRIVER_WARNING"
         ]
     }
 };
