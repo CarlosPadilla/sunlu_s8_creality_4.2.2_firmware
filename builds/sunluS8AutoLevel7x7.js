@@ -18,9 +18,6 @@ module.exports = {
             ["PROBING_MARGIN", 15],
             ["GRID_MAX_POINTS_X", 7],
             "Z_MIN_PROBE_REPEATABILITY_TEST",
-
-            // For a BLTouch, Z_MIN_PROBE_ENDSTOP_HIT_STATE HIGH is standard
-            ["Z_MIN_PROBE_ENDSTOP_HIT_STATE", q`HIGH`],
         ],
         disable: [
             "Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN"
