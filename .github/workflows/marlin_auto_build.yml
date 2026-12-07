@@ -6,7 +6,7 @@ on:
       - 'builds/**'
       - '.github/workflows/**'
   schedule:
-    - cron:  '30 3 * * *'
+    - cron:  '30 3 * * 5'
   workflow_dispatch:
 
 # The action creates GitHub releases and pushes the updated build trackers /
