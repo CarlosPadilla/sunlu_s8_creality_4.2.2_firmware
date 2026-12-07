@@ -41,6 +41,13 @@ module.exports = {
             ["INVERT_Z_DIR", false],
             ["INVERT_E0_DIR", false],
             
+            // Endstop inversion, needed for endstops to work properly switches in sunlu s8 are normally closed
+            ["X_MIN_ENDSTOP_INVERTING", true],
+            ["Y_MIN_ENDSTOP_INVERTING", true],
+            ["Z_MIN_ENDSTOP_INVERTING", true],
+            
+
+            // Leave your homing directions at -1 (so Marlin knows home is at the minimum/switch side):
             ["X_HOME_DIR", -1],
             ["Y_HOME_DIR", -1],
             ["Z_HOME_DIR", -1],

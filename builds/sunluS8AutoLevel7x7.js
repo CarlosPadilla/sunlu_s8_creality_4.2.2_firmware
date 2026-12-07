@@ -17,7 +17,10 @@ module.exports = {
             ["NOZZLE_TO_PROBE_OFFSET", [-44, -7, 0]],
             ["PROBING_MARGIN", 15],
             ["GRID_MAX_POINTS_X", 7],
-            "Z_MIN_PROBE_REPEATABILITY_TEST"
+            "Z_MIN_PROBE_REPEATABILITY_TEST",
+
+            // Z endstop is not required as we will be using bltouch for Z homing
+            ["Z_MIN_ENDSTOP_INVERTING", false],
         ],
         disable: [
             "Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN"
