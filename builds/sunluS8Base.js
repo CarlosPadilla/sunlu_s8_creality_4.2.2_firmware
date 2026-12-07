@@ -40,6 +40,10 @@ module.exports = {
             ["INVERT_Y_DIR", true],
             ["INVERT_Z_DIR", false],
             ["INVERT_E0_DIR", false],
+            
+            ["X_HOME_DIR", -1],
+            ["Y_HOME_DIR", -1],
+            ["Z_HOME_DIR", -1],
 
             // Screen: use the Creality 12864 (ST7920) pin mapping from the board's
             // pins file. The Sunlu S8 display is electrically the same panel, so
