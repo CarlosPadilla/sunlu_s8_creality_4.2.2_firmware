@@ -69,7 +69,11 @@ module.exports = {
 
             // Bed leveling helper menu
             "LCD_BED_TRAMMING",
-            "BED_TRAMMING_INCLUDE_CENTER"
+            "BED_TRAMMING_INCLUDE_CENTER",
+
+            // Disable Creality 4.2.2 warnings
+            "NO_CREALITY_422_MCU_WARNING",
+            "NO_CREALITY_422_DRIVER_WARNING"
         ],
         disable: []
     },
