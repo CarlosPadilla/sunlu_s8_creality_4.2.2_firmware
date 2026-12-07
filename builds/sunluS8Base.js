@@ -88,10 +88,6 @@ module.exports = {
 
             // Advanced pause for M600 filament change
             "ADVANCED_PAUSE_FEATURE",
-
-            // Disable Creality 4.2.2 warnings
-            "NO_CREALITY_422_MCU_WARNING",
-            "NO_CREALITY_422_DRIVER_WARNING"
         ]
     }
 };
